@@ -1,0 +1,9 @@
+*.exe
+*.msi
+dist/
+third_party/bin/*
+!third_party/bin/.gitkeep
+third_party/_download/
+__pycache__/
+*.log
+configs/
