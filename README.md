@@ -85,3 +85,7 @@ GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -o perde-win.exe ./cmd/perde-wi
 Coffee: 10 EUR (live TL equivalent shown by `perde-win coffee`).
 IBAN payments must be made in TL. BTC address and IBAN are printed by
 `perde-win coffee`.
+
+## Licensing
+
+GPL-3.0 (see `LICENSE`). For closed-source commercial use, see `COMMERCIAL-LICENSE.md`.
