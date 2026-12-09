@@ -88,4 +88,35 @@ IBAN payments must be made in TL. BTC address and IBAN are printed by
 
 ## Licensing
 
-GPL-3.0 (see `LICENSE`). For closed-source commercial use, see `COMMERCIAL-LICENSE.md`.
+**Dual licensed: GPL-3.0 + Commercial.**
+
+- **GPL-3.0** (see `LICENSE`) — free for personal, educational and
+  GPL-compatible use.
+- **Commercial** (see `COMMERCIAL-LICENSE.md`) — required for closed-source or
+  commercial use without GPL obligations. Contact: github.com/ulas2205/issues
+
+### Legal notice
+
+Copyright © 2026 Ulaş Çavuşoğlu. All rights reserved.
+
+The following constitute **copyright infringement and trade-secret
+misappropriation**, and the copyright holder reserves all rights and
+remedies available under law (including infringement, trademark,
+misappropriation, contract and unfair-competition claims, damages,
+account of profits and injunctive relief):
+
+- Using this code in a closed-source or commercial product **without a
+  commercial license**.
+- Using the **Perde name, logo or UI identity** without a trademark license.
+- Using this code — in whole or in part — as **training data** for third-party
+  AI models, or retaining it in third-party model training pipelines.
+- Distributing this code to third parties without complying with the GPL-3.0
+  terms.
+
+Third-party AI services (code assistants, model providers) that receive this
+code in a request context **acquire no license, copyright or usage right**
+whatsoever. Commercial licensing covers licensing the **software to end
+users**; it does **not** extend to using the code as model-training data.
+
+This notice is part of `LICENSE` and `COMMERCIAL-LICENSE.md` and is binding
+on every party who accesses, uses or transmits this code.
